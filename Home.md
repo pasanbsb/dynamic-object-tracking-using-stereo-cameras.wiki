@@ -1,7 +1,5 @@
 Welcome to the dynamic-object-tracking-using-stereo-cameras wiki!
 
-Welcome to the dynamic-object-tracking-using-stereo-cameras wiki!
-
 # Dynamic Object Detection Using Stereo Cameras
 
 # Camera calibration
