@@ -21,4 +21,4 @@ If the color is only used to identify objects the system is not able to identify
 
 Although objects are similar in color the first object is tracked and the system distinguishes it by the intensity difference in depth map. This improves the tracking accuracy. The observed minimum distance difference between two objects that system can distinguish was 2ft.
 
-![Figure 1](<a href="https://imgbb.com/"><img src="https://image.ibb.co/dkwvD5/depth1.png" alt="depth1" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>free photos upload website</a><br />)
+![Figure 1](https://image.ibb.co/dkwvD5/depth1.png)
